@@ -92,9 +92,9 @@ async def test_allowed_non_write_tools_pass(tool_id: str) -> None:
     [
         "connector_devaz_knowledge_1eb9.write_note",
         "connector_devaz_knowledge_1eb9.reindex",
-        "connector_2tbug_e04f.update_ticket",
-        "connector_2tbug_e04f.create_ticket",
-        "connector_2tbug_e04f.delete_ticket",
+        "connector_2tbug_68c3.update_ticket",
+        "connector_2tbug_68c3.create_ticket",
+        "connector_2tbug_68c3.delete_ticket",
         "file_system.bash",
         "client.unknown",
     ],

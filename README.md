@@ -6,8 +6,8 @@ Agent local et manuel qui synchronise les informations des neuf projets 2tbug ve
 
 - Python 3.12 et [uv](https://docs.astral.sh/uv/)
 - Une clé API Mistral dans `MISTRAL_API_KEY`, avec le scope `Private and shared connectors`
-- Les connecteurs `2tbug_e04f` et `devaz_knowledge_1eb9` connectés dans Mistral Studio
-- Le connecteur 2tbug rafraîchi pour exposer `list_notifications` — 23 outils attendus
+- Les connecteurs `2tbug_68c3` et `devaz_knowledge_1eb9` connectés dans Mistral Studio
+- Le connecteur 2tbug expose `list_notifications` — 23 outils
 
 Ne partage jamais ta clé API dans Git ou dans une conversation.
 

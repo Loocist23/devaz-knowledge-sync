@@ -27,9 +27,16 @@ def test_instructions_cover_mapping_notifications_and_append_only() -> None:
 
 
 def test_required_connector_tools_are_allowed() -> None:
-    assert "connector_2tbug_e04f.list_notifications" in ALLOWED_TOOL_IDS
+    assert "connector_2tbug_68c3.list_notifications" in ALLOWED_TOOL_IDS
     assert "connector_devaz_knowledge_1eb9.append_note" in ALLOWED_TOOL_IDS
     assert "connector_devaz_knowledge_1eb9.write_note" not in ALLOWED_TOOL_IDS
+
+
+def test_agent_uses_current_2tbug_connector_and_credential() -> None:
+    connectors = agent._bundle.harness.connectors or ()
+    by_name = {connector.connector_name: connector for connector in connectors}
+    assert by_name["2tbug_68c3"].credentials_name == "default"
+    assert "2tbug_e04f" not in by_name
 
 
 def test_create_agent_returns_independent_agent() -> None:

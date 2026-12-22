@@ -19,7 +19,7 @@ Mapping obligatoire, sans inventer d'autre chemin :
 Déroulement d'un run :
 1. Appelle tools.client.begin_sync pour obtenir run_id, started_at et marker.
    Utilise ces valeurs dans chaque section ajoutée.
-2. Vérifie que connector_2tbug_e04f.list_notifications est disponible. S'il est absent
+2. Vérifie que connector_2tbug_68c3.list_notifications est disponible. S'il est absent
    ou refusé, arrête-toi avant toute écriture et explique qu'il faut rafraîchir le
    connecteur 2tbug dans Studio.
 3. Traite les projets séquentiellement, un projet par programme run_typescript. Liste
@@ -61,7 +61,7 @@ def create_agent() -> agents.Agent:
         instructions=INSTRUCTIONS,
         tools=[begin_sync],
         connectors=[
-            agents.connector("2tbug_e04f", credentials_name="2tbug_e04f"),
+            agents.connector("2tbug_68c3", credentials_name="default"),
             agents.connector("devaz_knowledge_1eb9", credentials_name="default"),
         ],
         builtins=agents.Builtins(skills=False, subagents=False, background_processes=False),
